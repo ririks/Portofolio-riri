@@ -64,7 +64,7 @@ var PROJECT_LINKS=[
 {img:'', imgs:['img/al-azhar.jpeg','img/al-azhar2.jpeg','img/al-azhar3.jpeg'], live:'', git:'https://github.com/ririks/Chatbot-Mobile.git', demo:''}, 
 {img:'', imgs:['img/kkn3.jpeg','img/kkn1.jpeg','img/kkn2.jpeg'], live:'',git:'https://github.com/ririks/Project-mobile.git',demo:''}, 
 {img:'', imgs:['img/lestari1.jpeg','img/lestari2.jpeg','img/lestari3.jpeg'], live:'',git:'https://github.com/Annisafitrianirizky/GLOKKNP.git',demo:''}, 
-{img:'', imgs:['img/jedapus1.png','img/jedapus.png','img/jedapus2.png'], live:'',git:'',demo:''}, 
+{img:'', imgs:['img/jedapus1.png','img/jedapus.png','img/jedapus2.png'], live:'',git:'https://github.com/ririks/Project-mobile.git',demo:''}, 
 {img:'', imgs:['img/saw2.png','img/saw1.png','img/saw3.png'], live:'',git:'https://github.com/almaids/spkwebsite.git',demo:''}, 
 //{img:'',live:'',git:'',demo:''}, /* 6. Sales Pulse */
 //{img:'',live:'',git:'',demo:''}, /* 7. Portfolio Kit */
