@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>All Projects · Riri Komalasari</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="../index.html" aria-label="Riri Komalasari, home"><span class="badge">RK</span></a>
+<a class="backlink" href="../index.html#projects">← Back to portfolio</a>
+<div class="navtools"><button id="theme" aria-label="Switch between light and dark theme" title="Switch theme"></button></div>
+</div></nav>
+
+<section class="pagehead"><div class="wrap">
+<h2>All projects</h2><p class="sub">Every project I have built, from class assignments to team and personal work. Tap a card to see the full details and links.</p>
+<div class="filters" role="group" aria-label="Filter projects"><button class="on" data-f="all">All</button><button data-f="web">Web</button><button data-f="mobile">Mobile</button><button data-f="data">Data</button></div>
+<div class="grid" id="pgrid"></div>
+</div></section>
+
+<footer>Made with 💗. © 2026 Riri Komalasari</footer>
+
+<div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mt"><div class="sheet">
+<div class="mimg" id="mimg"></div>
+<div class="mb"><span class="pill" id="mcat"></span><p class="stack" id="mstack"></p><h3 id="mt"></h3><p id="md"></p><hr>
+<a class="lk dark" id="mlive" href="#">↗ Live deployed web</a><a class="lk out" id="mgit" href="#">⌥ GitHub repository</a><a class="lk out" id="mdemo" href="#">▶ Demo / Documentation</a><hr>
+<div class="mf"><span>Riri Komalasari • Portfolio 2026</span><button id="mclose" type="button">Close preview</button></div></div>
+</div></div>
+
+<script src="../data.js"></script>
+<script src="../shared.js"></script>
+<script src="../projects.js"></script>
+</body>
+</html>

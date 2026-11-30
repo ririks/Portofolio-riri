@@ -1,0 +1,57 @@
+(function(){
+   var db=function(c){return '<ellipse cx="12" cy="5.5" rx="8" ry="3" fill="'+c+'"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13c0 1.7-3.6 3-8 3s-8-1.3-8-3z" fill="'+c+'" opacity=".85"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" fill="none" stroke="#fff" stroke-opacity=".7"/>'};
+   var bd=function(c,t,f){f=f||9;return '<rect x="2" y="2" width="20" height="20" rx="5" fill="'+c+'"/><text x="12" y="'+(12+f*.36)+'" text-anchor="middle" font-size="'+f+'" font-weight="800" fill="#fff" font-family="sans-serif">'+t+'</text>'};
+   var sh=function(a,b,t){return '<path d="M3 2l1.7 18L12 22l7.3-2L21 2z" fill="'+a+'"/><path d="M12 4v16.5l5.6-1.6L19 4z" fill="'+b+'"/><text x="12" y="16" text-anchor="middle" font-size="10" font-weight="800" fill="#fff" font-family="sans-serif">'+t+'</text>'};
+   var IC={
+   html:sh('#e44d26','#f16529','5'),css:sh('#1572b6','#33a9dc','3'),
+   js:'<rect x="2" y="2" width="20" height="20" rx="3" fill="#f7df1e"/><text x="21" y="20" text-anchor="end" font-size="9" font-weight="800" fill="#323330" font-family="sans-serif">JS</text>',
+   react:'<g fill="none" stroke="#61dafb" stroke-width="1.4"><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></g><circle cx="12" cy="12" r="1.8" fill="#61dafb"/>',
+   tailwind:'<path d="M12 6c-2.7 0-4.4 1.3-5 4 1-1.3 2.2-1.8 3.5-1.5.8.2 1.3.7 1.9 1.3 1 1 2.1 2.1 4.6 2.1 2.7 0 4.4-1.3 5-4-1 1.3-2.2 1.8-3.5 1.5-.8-.2-1.3-.7-1.9-1.3C15.6 7.1 14.5 6 12 6zM7 12c-2.7 0-4.4 1.3-5 4 1-1.3 2.2-1.8 3.5-1.5.8.2 1.3.7 1.9 1.3 1 1 2.1 2.1 4.6 2.1 2.7 0 4.4-1.3 5-4-1 1.3-2.2 1.8-3.5 1.5-.8-.2-1.3-.7-1.9-1.3C10.6 13.1 9.5 12 7 12z" fill="#38bdf8"/>',
+   figma:'<circle cx="15.5" cy="12" r="3.5" fill="#1abcfe"/><path d="M5 20.5A3.5 3.5 0 0 1 8.5 17H12v3.5a3.5 3.5 0 0 1-7 0z" fill="#0acf83"/><path d="M12 2v7h3.5a3.5 3.5 0 0 0 0-7z" fill="#ff7262"/><path d="M5 5.5A3.5 3.5 0 0 0 8.5 9H12V2H8.5A3.5 3.5 0 0 0 5 5.5z" fill="#f24e1e"/><path d="M5 12.5A3.5 3.5 0 0 0 8.5 16H12V9H8.5A3.5 3.5 0 0 0 5 12.5z" fill="#a259ff"/>',
+   node:'<path d="M12 2l8.5 5v10L12 22l-8.5-5V7z" fill="#539e43"/><text x="12" y="14.5" text-anchor="middle" font-size="6.5" font-weight="800" fill="#fff" font-family="sans-serif">node</text>',
+   express:bd('#374151','ex',10),
+   php:'<ellipse cx="12" cy="12" rx="11" ry="6.5" fill="#777bb3"/><text x="12" y="14.8" text-anchor="middle" font-size="8" font-weight="800" fill="#fff" font-family="sans-serif">php</text>',
+   laravel:bd('#ff2d20','L',13),mysql:db('#00758f'),pg:db('#336791'),sql:db('#e8478b'),
+   api:'<path d="M8 6L2 12l6 6M16 6l6 6-6 6" fill="none" stroke="#e8478b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="1.8" fill="#e8478b"/>',
+   flutter:'<path d="M13.5 2L3 12.5l3 3L19.5 2z" fill="#54c5f8"/><path d="M13.5 12.5L9 17l4.5 4.5h6l-6-6 4.5-3z" fill="#01579b"/>',
+   dart:'<path d="M4 8L8 4h9l3 3v10l-3 3H8l-4-4z" fill="#0175c2"/><path d="M8 4l12 12V7l-3-3z" fill="#40c4ff"/>',
+   kotlin:'<path d="M2 2h20L12 12l10 10H2z" fill="#7f52ff"/>',
+   firebase:'<path d="M5 18L7 3l3.5 6L12.5 5 19 18l-7 4z" fill="#ffca28"/><path d="M5 18l7-6 7 6-7 4z" fill="#f57c00"/>',
+   python:'<path d="M12 2C7 2 7.3 4.2 7.3 4.2V7H12v1H5.5S2 7.6 2 12.5 5 17 5 17h2v-2.5S7 11.5 10 11.5h4S16.5 11.6 16.5 9V4.5S17 2 12 2z" fill="#3776ab"/><path d="M12 22c5 0 4.7-2.2 4.7-2.2V17H12v-1h6.5S22 16.4 22 11.5 19 7 19 7h-2v2.5s0 3-3 3h-4S7.5 12.4 7.5 15v4.5S7 22 12 22z" fill="#ffd43b"/>',
+   pandas:'<rect x="4" y="3" width="3" height="18" rx="1" fill="#150458"/><rect x="10" y="7" width="3" height="10" rx="1" fill="#e70488"/><rect x="16" y="3" width="3" height="18" rx="1" fill="#150458"/>',
+   powerbi:'<rect x="3" y="12" width="4" height="9" rx="1" fill="#f2c811"/><rect x="10" y="7" width="4" height="14" rx="1" fill="#e8a900"/><rect x="17" y="2" width="4" height="19" rx="1" fill="#d58a00"/>',
+   aws:'<path d="M6.5 17a4 4 0 0 1-.5-7.9A5.5 5.5 0 0 1 16.6 8 4.5 4.5 0 0 1 17.5 17z" fill="#232f3e"/><path d="M5 20c4 2 10 2 14 0" fill="none" stroke="#ff9900" stroke-width="2" stroke-linecap="round"/>',
+   docker:'<g fill="#2496ed"><rect x="4" y="9" width="3" height="3"/><rect x="8" y="9" width="3" height="3"/><rect x="12" y="9" width="3" height="3"/><rect x="8" y="5" width="3" height="3"/><rect x="12" y="5" width="3" height="3"/></g><path d="M2 13h17c1 0 2-.6 2.5-1.5 1 .3 1.5 1 1.5 1.5-.3 4-4 7-9 7S2.5 18 2 13z" fill="#2496ed"/>',
+   git:'<path d="M12 1.5L22.5 12 12 22.5 1.5 12z" fill="#f05032"/><g stroke="#fff" stroke-width="1.6" fill="#fff"><circle cx="9" cy="8" r="1.5"/><circle cx="9" cy="16" r="1.5"/><circle cx="15" cy="12" r="1.5"/><path d="M9 8v8M9 10c0 2 3 2 6 2" fill="none"/></g>',
+   vscode:'<path d="M17 2l5 2.5v15L17 22 7 13l-4 3-1-1V9l1-1 4 3z" fill="#007acc"/><path d="M17 6.5L11 12l6 5.5z" fill="#fff"/>',
+   postman:'<circle cx="12" cy="12" r="10" fill="#ff6c37"/><path d="M7 17l8-8m0 0h-4m4 0v4" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+   linux:'<ellipse cx="12" cy="14" rx="6.5" ry="7.5" fill="#222"/><ellipse cx="12" cy="15.5" rx="3.8" ry="5" fill="#fff"/><circle cx="12" cy="6" r="4" fill="#222"/><circle cx="10.5" cy="5.5" r=".9" fill="#fff"/><circle cx="13.5" cy="5.5" r=".9" fill="#fff"/><path d="M10.5 7.5h3L12 9z" fill="#f5a623"/><ellipse cx="8.5" cy="21.5" rx="2.5" ry="1.2" fill="#f5a623"/><ellipse cx="15.5" cy="21.5" rx="2.5" ry="1.2" fill="#f5a623"/>',
+   team:'<circle cx="12" cy="8" r="3" fill="#e8478b"/><path d="M6 20c0-4 3-6 6-6s6 2 6 6z" fill="#e8478b"/><circle cx="5" cy="10" r="2.2" fill="#f9a8cf"/><circle cx="19" cy="10" r="2.2" fill="#f9a8cf"/>',
+   idea:'<path d="M12 2a6.5 6.5 0 0 0-3.5 12c.6.5 1 1.2 1 2h5c0-.8.4-1.5 1-2A6.5 6.5 0 0 0 12 2z" fill="#ffd166"/><rect x="9.5" y="17.5" width="5" height="2" rx="1" fill="#9ca3af"/><rect x="10.5" y="20" width="3" height="1.8" rx=".9" fill="#9ca3af"/>',
+   id:'<rect x="2" y="4" width="20" height="8" fill="#e70011"/><rect x="2" y="12" width="20" height="8" fill="#fff" stroke="#ddd"/>',
+   en:'<rect x="2" y="3" width="20" height="14" rx="4" fill="#3b82f6"/><path d="M7 17v4l5-4z" fill="#3b82f6"/><text x="12" y="13.2" text-anchor="middle" font-size="8" font-weight="800" fill="#fff" font-family="sans-serif">EN</text>'};
+   var S=[
+   {k:'Frontend',e:'🌸',d:'Building clean, responsive pages that feel good to use on any screen.',t:[['html','HTML'],['css','CSS'],['js','JavaScript'],['react','React'],['tailwind','Tailwind CSS'],['figma','Figma']]},
+   {k:'Backend & DB',e:'🌷',d:'Designing APIs and databases that store data safely and answer quickly.',t:[['node','Node.js'],['express','Express'],['php','PHP'],['laravel','Laravel'],['mysql','MySQL'],['pg','PostgreSQL'],['api','REST API']]},
+   {k:'Mobile',e:'🦋',d:'Making small apps for Android and iOS from one codebase.',t:[['flutter','Flutter'],['dart','Dart'],['kotlin','Kotlin'],['firebase','Firebase']]},
+   {k:'Data & Cloud',e:'☁️',d:'Cleaning data, finding patterns and getting projects online.',t:[['sql','SQL'],['docker','Docker']]},
+   {k:'Tools & People',e:'🐾',d:'The everyday tools and habits that help a team ship work together.',t:[['git','Git & GitHub'],['vscode','VS Code'],['team','Teamwork'],['idea','Problem solving'],['id','Indonesian'],['en','English']]}];
+   var tabs=document.getElementById('stabs'),pn=document.getElementById('spanel');
+   function show(i){var s=S[i];[].forEach.call(tabs.children,function(b,j){b.setAttribute('aria-selected',j===i)});
+   pn.innerHTML='<div class="shead"><h3>'+s.e+' '+s.k+'</h3><p>'+s.d+'</p></div><div class="tools">'+s.t.map(function(x){return '<div class="tool"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">'+IC[x[0]]+'</svg></div><span>'+x[1]+'</span></div>'}).join('')+'</div>';
+   pn.classList.remove('pop');void pn.offsetWidth;pn.classList.add('pop')}
+   S.forEach(function(s,i){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.textContent=s.k;b.onclick=function(){show(i)};tabs.appendChild(b)});
+   show(0);
+   var C2=[{t:'IT Full Stack Developer: Mastering Web Development Blending With Data Science',o:'Rakamin Academy',y:'2024',c:'#e8478b'},{t:'TOEIC',o:'Global Institute Of Technology and Business',y:'2025',c:'#c2417a'},{t:'Microsoft Office Specialist Microsoft Excel Training',o:'Global Institute Of Technology and Business',y:'2026',c:'#a0408f'},{t:'Cybersecurity Basics',o:'Cisco',y:'2025',c:'#d6578f'}];
+   C2.forEach(function(c,i){var x=CERT_LINKS[i]||{};c.img=x.img;c.link=x.link});
+   function svg(c){return '<svg viewBox="0 0 400 300" role="img" aria-label="Certificate: '+c.t+'"><rect width="400" height="300" fill="#fffdf9"/><rect x="12" y="12" width="376" height="276" rx="8" fill="none" stroke="'+c.c+'" stroke-width="4"/><rect x="22" y="22" width="356" height="256" rx="4" fill="none" stroke="#f9a8cf" stroke-width="1.5" stroke-dasharray="4 4"/><text x="200" y="64" text-anchor="middle" font-family="Georgia,serif" font-size="13" letter-spacing="4" fill="'+c.c+'">CERTIFICATE OF COMPLETION</text><text x="200" y="98" text-anchor="middle" font-size="12" fill="#7d5a6b" font-family="sans-serif">Proudly presented to</text><text x="200" y="136" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="28" fill="#3b1d2c">Riri Komalasari</text><text x="200" y="172" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="17" fill="#3b1d2c">'+c.t+'</text><text x="200" y="194" text-anchor="middle" font-size="12" fill="#7d5a6b" font-family="sans-serif">'+c.o+' • '+c.y+'</text><circle cx="90" cy="244" r="22" fill="'+c.c+'"/><path d="M90 230l4 9 10 1-8 7 3 10-9-6-9 6 3-10-8-7 10-1z" fill="#fff"/><path d="M250 250h110" stroke="#3b1d2c" stroke-width="1.5"/><text x="305" y="266" text-anchor="middle" font-size="10" fill="#7d5a6b" font-family="sans-serif">Signature</text></svg>'}
+   var grid=document.getElementById('cgrid'),lb=document.getElementById('lb');
+   function open2(box,c){document.getElementById('lbimg').innerHTML=box.innerHTML;document.getElementById('lbcap').textContent=c.t+' • '+c.o+' • '+c.y;var a=document.getElementById('lblink');if(c.link){a.href=c.link;a.hidden=false}else{a.hidden=true}lb.hidden=false;document.body.style.overflow='hidden';document.getElementById('lbclose').focus()}
+   function close2(){lb.hidden=true;document.body.style.overflow=''}
+   C2.forEach(function(c){var d=document.createElement('article');d.className='card ccard';
+   d.innerHTML='<div class="cimg" tabindex="0" role="button" aria-label="Open certificate image">'+(c.img?'<img alt="Certificate: '+c.t+'" src="'+c.img+'">':svg(c))+'</div><div class="cbody"><h3></h3><p></p><div class="crow"><button type="button">View</button></div></div>';
+   var box=d.querySelector('.cimg');d.querySelector('h3').textContent=c.t;d.querySelector('p').textContent=c.o+' • '+c.y;
+   var go=function(){open2(box,c)};box.onclick=go;box.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}};d.querySelector('button').onclick=c.link?function(){window.open(c.link,'_blank','noopener')}:go;grid.appendChild(d)});
+   document.getElementById('lbclose').onclick=close2;lb.onclick=function(e){if(e.target===lb)close2()};
+   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!lb.hidden)close2()});
+   })();

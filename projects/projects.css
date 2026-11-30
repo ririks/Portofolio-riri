@@ -1,0 +1,7 @@
+.phead{padding:56px 0 0}
+.phead h1{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:10px}
+.phead h1 em{color:var(--pink)}
+.plist{padding:24px 0 72px}
+.pcount{margin:0 0 20px;color:var(--muted);font-weight:600;font-size:.95rem}
+.back{padding:9px 18px;font-size:.92rem;box-shadow:none}
+@media (max-width:760px){.phead{padding-top:32px}}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Riri Komalasari · IT Graduate Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="intro" class="intro" role="dialog" aria-label="Welcome">
+<canvas id="sky" aria-hidden="true"></canvas>
+<button id="itheme" type="button" aria-label="Switch between light and dark theme"></button>
+<div class="ic"><span class="ibadge"><i class="dot"></i>Riri Komalasari • IT graduate • 2026</span>
+<p class="ititle">Hi, I’m <em>Riri</em><span>.</span></p>
+<p class="isub">I'm an IT Developer and recent computer science graduate. Always looking up at the sky.</p>
+<button id="enter" class="ienter" type="button"><span>Explore my portfolio</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+<div class="ilinks"><a href="projects/projects.html">All projects </a><a href="https://github.com/ririks" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/riri-komalasari" target="_blank" rel="noopener">LinkedIn</a></div>
+<p class="hint">Tap the sky to make the cat hop 🐾</p></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<nav><div class="wrap">
+<a class="logo" href="#home" aria-label="Riri Komalasari, home"><span class="badge">RK</span></a>
+<div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div>
+<div class="navtools"><button id="theme" aria-label="Switch between light and dark theme" title="Switch theme"></button>
+<button id="menu" class="ham" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button></div>
+</div></nav>
+<div id="drawer" class="drawer" hidden><a href="#about">About me</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a><button id="dtheme" class="trow" type="button" aria-pressed="false"><span>Dark mode</span><i class="sw"></i></button></div>
+
+<header class="hero" id="home"><div class="paws" id="paws"></div><div class="wrap">
+<div>
+<p class="type" id="type" aria-live="off"></p>
+<h1>Hi, I’m Riri Komalasari. I build friendly, <em>reliable</em> software.</h1>
+<p class="sub" style="margin-top:16px">Fresh Computer science graduate with a focus on web development, mobile development, and databases. I’m looking for a junior developer role where I can ship real features and keep learning.</p>
+<div class="cta"><a class="btn" href="#projects">See my projects</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+</div>
+<div class="stage" aria-label="Animated illustration of a pink cat wearing glasses next to a laptop">
+<div class="blob"></div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Cat mascot">
+<g class="float">
+<path class="tail" d="M290 320 C350 320 365 250 335 225" fill="none" stroke="var(--pink2)" stroke-width="20" stroke-linecap="round"/>
+<ellipse cx="200" cy="320" rx="92" ry="64" fill="var(--fur)" stroke="var(--pink)" stroke-width="5"/>
+<g class="earL"><path d="M120 150 L132 82 L180 120Z" fill="var(--fur)" stroke="var(--pink)" stroke-width="5" stroke-linejoin="round"/><path d="M135 132 L140 100 L162 120Z" fill="var(--ear)"/></g>
+<path d="M280 150 L268 82 L220 120Z" fill="var(--fur)" stroke="var(--pink)" stroke-width="5" stroke-linejoin="round"/><path d="M265 132 L260 100 L238 120Z" fill="var(--ear)"/>
+<ellipse cx="200" cy="190" rx="95" ry="82" fill="var(--fur)" stroke="var(--pink)" stroke-width="5"/>
+<g class="eye"><ellipse cx="165" cy="188" rx="10" ry="14" fill="#3b1d2c"/><circle cx="168" cy="183" r="3.5" fill="#fff"/></g>
+<g class="eye"><ellipse cx="235" cy="188" rx="10" ry="14" fill="#3b1d2c"/><circle cx="238" cy="183" r="3.5" fill="#fff"/></g>
+<g fill="none" stroke="var(--pink)" stroke-width="4"><circle cx="165" cy="188" r="24"/><circle cx="235" cy="188" r="24"/><path d="M189 186 H211"/></g>
+<ellipse cx="140" cy="222" rx="14" ry="8" fill="var(--pink2)" opacity=".7"/><ellipse cx="260" cy="222" rx="14" ry="8" fill="var(--pink2)" opacity=".7"/>
+<path d="M192 216 L208 216 L200 226Z" fill="var(--pink)"/><path d="M200 226 Q190 238 180 230 M200 226 Q210 238 220 230" fill="none" stroke="#3b1d2c" stroke-width="3" stroke-linecap="round"/>
+<g stroke="var(--pink)" stroke-width="3" stroke-linecap="round"><path d="M110 212 L150 218 M110 228 L150 226 M290 212 L250 218 M290 228 L250 226"/></g>
+<rect x="140" y="292" width="120" height="76" rx="10" fill="var(--pink)"/><rect x="150" y="300" width="100" height="58" rx="6" fill="var(--surface)"/>
+<text x="200" y="336" text-anchor="middle" font-family="monospace" font-size="20" font-weight="700" fill="var(--pink)">&lt;/hi&gt;</text>
+<ellipse cx="150" cy="352" rx="22" ry="13" fill="var(--fur)" stroke="var(--pink)" stroke-width="4"/><ellipse cx="250" cy="352" rx="22" ry="13" fill="var(--fur)" stroke="var(--pink)" stroke-width="4"/>
+</g>
+<text class="heart" x="80" y="150" style="animation-delay:0s">💗</text><text class="heart" x="300" y="130" style="animation-delay:1.6s">🌸</text><text class="heart" x="330" y="200" style="animation-delay:3s">💖</text>
+</svg>
+</div></div></header>
+
+<section id="about"><div class="wrap about rv">
+<div class="stage" style="max-width:320px">
+<svg viewBox="0 0 300 300" role="img" aria-label="Photo-style portrait frame with a bunny and a butterfly">
+<rect x="20" y="20" width="260" height="260" rx="40" fill="var(--soft)" stroke="var(--pink)" stroke-width="5"/>
+<circle cx="150" cy="130" r="50" fill="var(--fur)" stroke="var(--pink)" stroke-width="4"/>
+<g class="earL"><ellipse cx="128" cy="55" rx="15" ry="42" fill="var(--fur)" stroke="var(--pink)" stroke-width="4"/><ellipse cx="128" cy="58" rx="7" ry="28" fill="var(--ear)"/></g>
+<ellipse cx="172" cy="55" rx="15" ry="42" fill="var(--fur)" stroke="var(--pink)" stroke-width="4"/><ellipse cx="172" cy="58" rx="7" ry="28" fill="var(--ear)"/>
+<g class="eye"><circle cx="134" cy="128" r="6" fill="#3b1d2c"/></g><g class="eye"><circle cx="166" cy="128" r="6" fill="#3b1d2c"/></g>
+<path d="M144 145 L156 145 L150 152Z" fill="var(--pink)"/><path d="M150 152 V158 M150 158 Q142 164 136 158 M150 158 Q158 164 164 158" fill="none" stroke="#3b1d2c" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M95 270 Q150 150 205 270Z" fill="var(--pink)"/><rect x="120" y="215" width="60" height="40" rx="6" fill="var(--surface)"/><text x="150" y="242" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="var(--pink)">{ }</text>
+<g class="float"><g transform="translate(235 70)"><path d="M0 0 C-22-30-40-6-12 8 C-34 24-12 36 0 8Z" fill="var(--pink2)"/><path d="M0 0 C22-30 40-6 12 8 C34 24 12 36 0 8Z" fill="var(--pink)"/></g></g>
+</svg></div>
+<div>
+<h2>About me</h2>
+<p>I graduated with a degree in Computer Science and a love for turning messy problems into clear, usable tools. During my studies I built web apps, designed relational databases and led a small team for my final-year project.</p>
+<p>Outside of class I volunteer as a mentor for first-year students, and I always have a cat video open in another tab.</p>
+<div class="facts"><div><b>3.96</b>GPA</div><div><b>4+</b>Projects</div><div><b>3</b>Certificates</div></div>
+<div class="cta"><a class="btn" href="#" onclick="toast('Add your CV file link here');return false">Download CV</a></div>
+</div></div></section>
+
+<section id="skills" style="background:var(--soft)"><div class="wrap rv">
+<h2>Skills &amp; tools</h2><p class="sub">Pick a topic to see the tools I use and how comfortable I am with each one.</p>
+<div class="stabs" id="stabs" role="tablist" aria-label="Skill topics"></div>
+<div class="spanel" id="spanel" role="tabpanel"></div>
+</div></section>
+
+<section id="projects"><div class="wrap rv">
+<h2>Projects</h2><p class="sub">A selection of class, team and personal work.</p>
+<div class="filters" role="group" aria-label="Filter projects"><button class="on" data-f="all">All</button><button data-f="web">Web</button><button data-f="mobile">Mobile</button><button data-f="data">Data</button></div>
+<div class="grid" id="pgrid"></div></div></div></section>
+
+<section id="journey" style="background:var(--soft)"><div class="wrap rv">
+<h2>Journey</h2><p class="sub">Education, experience and certifications.</p>
+<div class="tl">
+<div class="item"><small>2022 to 2026</small><h3>B.Sc. Information Technology</h3><p>Global Institute of Technology and Business, Indonesia. Focus on software engineering and databases.</p></div>
+<div class="item"><small>Sept 2025 to Dec 2025</small><h3>IT Development Intern</h3><p>Sekolah Islam Al-Azhar BSD. Developed a WhatsApp chatbot to support the school's student registration process, helping prospective students and parents access enrollment information and making the registration process more efficient.</p></div>
+<div class="item"><small>Sept 2024 to Dec 2024</small><h3>Independent Study (MSIB) – PT Rakamin Kolektif Madani</h3><p>Participated in the Certified Independent Study Program (MSIB) at Rakamin Academy, completing the IT Full Stack Developer: Mastering Web Development Blending with Data Science program. Gained hands-on experience in full-stack web development, database management, and data science fundamentals through practical projects and collaborative learning.</p></div>
+</div>
+<h3 style="margin:40px 0 6px">Certificates</h3><p class="sub" style="margin-bottom:20px">Tap a card to see it bigger.</p>
+<div class="cgrid" id="cgrid"></div>
+</div></section>
+
+<section id="contact"><div class="wrap contact rv">
+<div><h2>Let’s work together</h2><p class="sub">Open to junior developer, IT support and internship roles. I usually reply within a day.</p>
+<ul><li>📧 <a href="mailto:riri@example.com">ririkomalasari50@gmail.com</a></li><li>💼 <a href="https://www.linkedin.com/in/riri-komalasari">LinkedIn</a></li><li>🐙 <a href="https://github.com/ririks">GitHub</a></li><li>📍 Tangerang, Indonesia</li></ul></div>
+<form class="card" id="form"><div><label for="n">Name</label><input id="n" required></div><div><label for="e">Email</label><input id="e" type="email" required></div><div><label for="m">Message</label><textarea id="m" rows="4" required></textarea></div><button class="btn" type="submit">Send message</button></form>
+</div></section>
+
+<footer>Made with 💗. © 2026 Riri Komalasari</footer>
+<div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mt"><div class="sheet">
+    <div class="mimg" id="mimg"></div>
+    <div class="mb"><span class="pill" id="mcat"></span><p class="stack" id="mstack"></p><h3 id="mt"></h3><p id="md"></p><hr>
+    <a class="lk dark" id="mlive" href="#">↗ Live deployed web</a><a class="lk out" id="mgit" href="#">⌥ GitHub repository</a><a class="lk out" id="mdemo" href="#">▶ Demo / Documentation</a><hr>
+    <div class="ilinks"><a href="projects/projects.html">All projects</a><a href="https://github.com/ririks" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/riri-komalasari" target="_blank" rel="noopener">LinkedIn</a></div>
+    <div class="mf"><span>Riri Komalasari • Portfolio 2026</span><button id="mclose" type="button">Close preview</button></div></div>
+    </div></div>
+    <div id="lb" class="modal" hidden role="dialog" aria-modal="true" aria-label="Certificate preview"><div class="lbx"><div id="lbimg"></div><p id="lbcap"></p><div class="lbact"><a id="lblink" class="btn ghost" target="_blank" rel="noopener" hidden>Open credential ↗</a><button id="lbclose" class="btn" type="button">Close</button></div></div></div>
+<script src="data.js"></script>
+<script src="shared.js"></script>
+<script src="main.js"></script>
+<script src="intro.js"></script>
+<script src="skills.js"></script>
+</body>
+</html>
