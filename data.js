@@ -55,7 +55,7 @@ var PROJECT_LINKS=[
 {img:'', imgs:['img/al-azhar.jpeg','img/al-azhar2.jpeg','img/al-azhar3.jpeg'], live:'', git:'https://github.com/ririks/Chatbot-Mobile.git', demo:''}, /* 1. WhatsApp Chatbot & Mobile App */
 {img:'', imgs:['img/kkn3.jpeg','img/kkn1.jpeg','img/kkn2.jpeg'], live:'',git:'https://github.com/ririks/Project-mobile.git',demo:''}, /* 2. KKN & KKP Information Portal */
 {img:'', imgs:['img/lestari1.jpeg','img/lestari2.jpeg','img/lestari3.jpeg'], live:'',git:'https://github.com/Annisafitrianirizky/GLOKKNP.git',demo:''}, /* 3. Campus Insights */
-{img:'', imgs:['img/jedapus1.png','img/jedapus.png','img/jedapus2.png'], live:'',git:'',demo:''}, /* 4. Warung Order */
+{img:'', imgs:['img/jedapus1.png','img/jedapus.png','img/jedapus2.png'], live:'',git:'https://github.com/ririks/Project-mobile.git',demo:''}, /* 4. Warung Order */
 //{img:'',live:'',git:'',demo:''}, /* 5. Pawfile */
 //{img:'',live:'',git:'',demo:''}, /* 6. Sales Pulse */
 //{img:'',live:'',git:'',demo:''}, /* 7. Portfolio Kit */
