@@ -1,6 +1,4 @@
-/* Fungsi bersama untuk index.html dan projects/projects.html (kartu proyek + popup detail) */
-/* Path gambar selalu dihitung dari folder tempat shared.js berada, jadi aman dipakai dari halaman di subfolder */
-var BASE=document.currentScript.src.replace(/[^\/]*$/,'');
+window.BASE=window.BASE||'';
 function asset(u){return /^(https?:)?\/\/|^data:/.test(u)?u:BASE+u}
 function mock(k){
 var side='<rect width="150" height="120" rx="10" fill="#fff"/><rect width="150" height="18" rx="10" fill="#fde4ef"/><circle cx="12" cy="9" r="3" fill="#f87171"/><circle cx="22" cy="9" r="3" fill="#fbbf24"/><circle cx="32" cy="9" r="3" fill="#34d399"/><rect x="10" y="26" width="30" height="86" rx="5" fill="#fdf0f6"/><rect x="48" y="26" width="92" height="26" rx="5" fill="#3b1d2c"/><rect x="48" y="58" width="43" height="22" rx="5" fill="#fde4ef"/><rect x="97" y="58" width="43" height="22" rx="5" fill="#fde4ef"/><rect x="48" y="86" width="92" height="26" rx="5" fill="#fdf0f6"/>';

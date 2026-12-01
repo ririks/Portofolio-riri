@@ -28,4 +28,4 @@ function setMenu(o){dr.hidden=!o;menu.setAttribute('aria-expanded',o);menu.setAt
 menu.onclick=function(e){e.stopPropagation();setMenu(dr.hidden)};
 dr.onclick=function(e){if(e.target.tagName==='A')setMenu(false)};
 document.addEventListener('click',function(e){if(!dr.hidden&&!dr.contains(e.target))setMenu(false)});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});z

@@ -78,3 +78,4 @@ var CERT_LINKS=[
 {img:'img/excel.jpeg',link:'https://drive.google.com/file/d/1_6N3UnNDyd__SHr3f2F1RSyBAD8BjAHf/view?usp=sharing'}, /* 3. Responsive Web Design */
 //{img:'',link:''}  /* 4. Cybersecurity Basics */
 ];
+
